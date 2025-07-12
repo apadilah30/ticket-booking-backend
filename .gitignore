@@ -1,0 +1,12 @@
+# Binaries
+*.exe
+*.out
+*.test
+bin/
+
+# Vendor
+/vendor/
+
+# IDEs
+.vscode/
+.idea/
